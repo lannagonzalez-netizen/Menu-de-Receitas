@@ -1,0 +1,142 @@
+*{margin: 0; padding: 0;}
+body{
+    font-family: Arial, Helvetica, sans-serif;/*Define a fonte para o corpo da pagina*/
+    font-size: 20px;/*Define o tamanho da fonte para o corpo da pagina*/
+    background-color: rgb(248, 143, 124);/* Define a cor de fundo para a pagina*/
+    color: rgb(255, 203, 183);/* Define a cor do texto para a pagina*/
+}
+.menu  {
+    list-style: none;/*Remoce os marcadores da lista*/
+    border: 2px solid rgb(255, 49, 111);/*Adiciona um a borda ao redor do menu*/
+    background-color: rgb(243, 26, 91);/*define a cor de fundo para o menu*/
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.menu li{
+    position: relative;/*define a posição relativa para os itens do menu*/
+    /*position relative ultiliza seu prorpio canto para referenciar sua posição*/
+    border-right: 1px solid #eb7272;/* adiciona uma borda a dirteita de cada item do menu*/
+    width: 150px;
+    text-align: center;
+}
+.menu li a{
+    display: block;/*exibe os links dos itens do menu em bloco*/
+    padding: 10px;/*adiciona um espaçamento interno aos links dos itens do menu*/
+    color: rgb(255, 203, 183);/*define a cor do texto para os links dos itens do menu*/
+    text-decoration: none;/*remove o sublinhado dos links dos itens do menu*/   
+}
+ /* estilo para os links do menu*/
+.menu li a:hover{/*estilo para os links do menu ao passar o mouse sobre eles*/
+background-color: #f76565;/*define a cor do fundo para os links do menu ao passar o mouse sobre eles*/
+color: #720019;/* define a cor do texto para os links do menu ao passar o mouse sobre eles*/
+-moz-boxshadow: 0 3px 10px 0 #CCC;/*adiciona uma sombra ao redor dos links do menu ao passar o mouse*/
+-webkit-boxshadow: 0 3px 10px 0 #7c6d6d;/* adiciona uma sombra ao redor dos links do menu ao passar o mouse sobre eles*/
+text-shadow: 0px 0px 5px #857272;/*adiciona uma sombra ao texto dos links do menu ao passar o mouse*/
+}
+.menu li ul{/* estilo para os submenus*/
+    position:absolute;/*define a posição absoluta para os sublinhados*/
+    top: 100%;/*posiciona os submenus abaixos dos itens do menu principal*/
+    left:0;/*posiciona os submenus alinhados a esquerda dos itens do menu principal*/
+    background-color: cadetblue;/*Define a cor de fundo para os submenus*/
+    display:none;/*oculta os submenus por padrão*/
+    list-style: none;
+}
+/*estilo para os itens do submenu descer*/
+.menu li:hover ul, .menu li.over ul{display:block;}/*exibe o submenu ao passar o mouse sobre os item do menu principal*/
+.menu li ul li{/* estilo para os itens do submenu*/
+border: 3px solid #f12849;/*adiciona uma borda ao redor dos itens do submenu*/
+display: block;/*exibe os itens do submenu em bloco*/
+background-color: rgb(223, 32, 105);/*define a cor de fundo para os itens do submenu*/
+width: 150px;/*define a largura dos itens do submenu*/
+color: rgb(95, 10, 10);/*define a cor do texto dos itens do submenu*/
+  
+}
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(255, 77, 130);
+}
+
+.bolo-de-chocolate{
+    height: 300px;
+    width: 500px;
+}   
+.brigadeiro{
+height: 300px;
+width: 400px;
+}
+
+.beijinho{
+height: 300px;
+width: 415px;
+}
+.empadinha-de-camarao{
+height: 300px;
+width: 300px;
+}
+.torta-de-palmito{
+height: 310px;
+width: 400px;
+}
+.canja{
+height: 300px;
+width: 400px;
+}
+.sopa-de-abobora-com-frango{
+    height: 270px;
+    width: 390px;
+}
+
+.sopa-de-cebola{
+    height: 320px;
+    width: 425px;
+}
+.sopa-minestra{
+    height: 300px;
+    width: 400px;
+}
+.sucodeuva{
+    height: 300px;
+    width: 358px;
+}
+.sucodelimao{
+    height: 300px;
+    width: 358px;
+}
+.sucodemorango{
+    height: 300px;
+    width: 358px;
+}
+.sucodeabacaxicomhortela{
+    height: 300px;
+    width: 358px;
+}
+
+.ingredientes,
+.modo,
+.recheio,
+.montagem{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: rgb(190, 45, 75);
+    width: 80%;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    text-align: justify;
+    color: rgb(255, 225, 215);
+    line-height: 1.5;
+    box-sizing: border-box;
+}
+
+.ingredientes h1,
+.modo h1,
+.recheio h1,
+.montagem h1{
+    color: rgb(255, 238, 232);
+    text-align: center;
+}
